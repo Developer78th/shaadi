@@ -1,0 +1,580 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --royal-green: #064b38;
+    --deep-green: #032f24;
+    --gold: #d4af62;
+    --light-gold: #f5dfaa;
+    --cream: #fffaf0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--deep-green);
+    color: var(--cream);
+    min-height: 100vh;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at center, #0d6249 0%, #032f24 75%);
+}
+
+.welcome-card,
+.invitation-card {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 55px 30px;
+    border: 2px solid var(--gold);
+    outline: 1px solid rgba(212, 175, 98, 0.4);
+    outline-offset: 8px;
+    background: rgba(3, 47, 36, 0.92);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+}
+
+.welcome-small {
+    color: var(--light-gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 65px);
+    margin: 25px 0;
+}
+
+h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+h3 {
+    font-size: 34px;
+    margin: 25px 0;
+}
+
+.welcome-message,
+.invitation-message {
+    color: var(--cream);
+    line-height: 1.9;
+    font-size: 14px;
+    margin: 20px auto;
+    max-width: 450px;
+}
+
+.gold-line {
+    width: 100px;
+    height: 2px;
+    margin: 25px auto;
+    background: var(--gold);
+}
+
+.gold-button {
+    border: 1px solid var(--gold);
+    background: var(--gold);
+    color: var(--deep-green);
+    padding: 14px 32px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 20px;
+}
+
+.gold-button:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.welcome-footer {
+    color: var(--light-gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 35px;
+}
+
+/* Invitation Screen */
+.invitation-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    background:
+        radial-gradient(circle at center, #0d6249 0%, #032f24 75%);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.invitation-card {
+    max-width: 700px;
+}
+
+#guestName {
+    overflow-wrap: anywhere;
+}
+
+.events-container {
+    display: grid;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.event-box {
+    border: 1px solid var(--gold);
+    padding: 20px;
+    background: rgba(212, 175, 98, 0.08);
+}
+
+.event-box h4 {
+    color: var(--light-gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.event-box p {
+    color: var(--cream);
+    font-size: 13px;
+}
+
+.invitation-footer {
+    color: var(--light-gold);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .welcome-card,
+    .invitation-card {
+        padding: 40px 20px;
+    }
+
+    .welcome-small {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    h3 {
+        font-size: 29px;
+    }
+
+    .gold-button {
+        width: 100%;
+    }
+}
+
+/* Invitation Generator */
+#invitationForm {
+    text-align: left;
+}
+
+#invitationForm > label {
+    display: block;
+    color: var(--light-gold);
+    margin-bottom: 10px;
+}
+
+#guestInput,
+#generatedLink {
+    width: 100%;
+    padding: 14px;
+    background: var(--cream);
+    color: var(--deep-green);
+    border: 1px solid var(--gold);
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+}
+
+#invitationForm .event-box {
+    margin: 10px 0;
+    color: var(--cream);
+}
+
+#invitationForm input[type="checkbox"] {
+    accent-color: var(--gold);
+    margin-right: 10px;
+}
+
+#resultBox {
+    margin-top: 25px;
+}
+
+/* Wedding Countdown */
+.countdown-section {
+    margin: 30px 0;
+}
+
+.countdown-section h3 {
+    margin-bottom: 20px;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.countdown-box {
+    width: 90px;
+    padding: 15px 8px;
+    border: 1px solid var(--gold);
+    background: rgba(212, 175, 98, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.countdown-box span {
+    color: var(--gold);
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.countdown-box small {
+    color: var(--cream);
+    font-size: 11px;
+}
+
+/* RSVP Section */
+.rsvp-section {
+    margin-top: 35px;
+    border-top: 1px solid var(--gold);
+    padding-top: 20px;
+}
+
+.rsvp-section button {
+    display: block;
+    width: 100%;
+    margin: 12px auto;
+    max-width: 300px;
+}
+
+.event-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.event-option input[type="number"] {
+    width: 75px;
+    padding: 9px;
+    background: var(--cream);
+    color: var(--deep-green);
+    border: 1px solid var(--gold);
+}
+
+.event-option input:disabled {
+    opacity: 0.4;
+}
+
+.event-option small {
+    color: var(--light-gold);
+}
+
+/* Mobile Responsive Wedding Invitation */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.event-box {
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .container,
+    .invitation-card,
+    .welcome-card {
+        width: 94%;
+        max-width: 100%;
+        margin: 15px auto;
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    button {
+        width: 100%;
+        margin: 7px 0;
+    }
+
+    .event-option {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .event-option input[type="number"],
+    .event-option select {
+        width: 100%;
+    }
+
+    #eventsContainer {
+        width: 100%;
+    }
+
+    #countdown {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .container,
+    .invitation-card,
+    .welcome-card {
+        padding: 15px 10px;
+    }
+}
+
+/* ROYAL WEDDING THEME */
+
+:root {
+    --royal-green: #003b24;
+    --gold: #d6ad48;
+    --light-gold: #f8e4a0;
+}
+
+.welcome-screen,
+#invitationScreen {
+    min-height: 100vh;
+    width: 100%;
+    background:
+        linear-gradient(
+            rgba(0, 35, 20, 0.30),
+            rgba(0, 35, 20, 0.45)
+        ),
+        url("images/wedding-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 15px;
+}
+
+.welcome-content {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+    padding: 35px 20px;
+    color: white;
+    background: rgba(0, 35, 20, 0.28);
+    border: 1px solid rgba(214, 173, 72, 0.55);
+    border-radius: 20px;
+    backdrop-filter: blur(2px);
+}
+
+.welcome-small {
+    color: var(--light-gold);
+    font-size: 22px;
+    font-style: italic;
+}
+
+.welcome-content h1 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 6vw, 65px);
+    text-shadow: 0 0 15px rgba(214, 173, 72, 0.5);
+}
+
+.welcome-message {
+    font-size: 18px;
+    color: white;
+}
+
+.couple-names,
+.invitation-couple-names {
+    color: var(--light-gold);
+    font-family: "Brush Script MT", cursive;
+    font-size: clamp(48px, 9vw, 90px);
+    font-weight: bold;
+    text-shadow: 0 0 15px #b88b2b;
+    margin: 20px 0;
+}
+
+.couple-names span,
+.invitation-couple-names span {
+    color: #fff0b0;
+    font-size: 0.7em;
+}
+
+.couple-tagline {
+    color: white;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.royal-button {
+    background: var(--royal-green);
+    color: white;
+    border: 2px solid var(--gold);
+    border-radius: 40px;
+    padding: 16px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    margin: 25px 0;
+    box-shadow: 0 0 15px rgba(214, 173, 72, 0.5);
+    transition: 0.3s;
+}
+
+.royal-button:hover {
+    background: var(--gold);
+    color: var(--royal-green);
+    transform: scale(1.04);
+}
+
+.welcome-events {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.welcome-events div {
+    padding: 12px 20px;
+    border-right: 1px solid var(--gold);
+}
+
+.welcome-events h3 {
+    color: var(--light-gold);
+}
+
+.welcome-events p {
+    color: white;
+}
+
+.invitation-couple-names {
+    text-align: center;
+    font-size: clamp(40px, 8vw, 70px);
+}
+
+@media (max-width: 600px) {
+    .welcome-content {
+        padding: 25px 12px;
+    }
+
+    .welcome-events {
+        gap: 5px;
+    }
+
+    .welcome-events div {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    .couple-tagline {
+        font-size: 16px;
+    }
+
+    .royal-button {
+        width: 90%;
+    }
+}
+#welcomeScreen.hidden,
+#invitationScreen.hidden {
+    display: none !important;
+}
+
+.quran-verse {
+    max-width: 850px;
+    margin: 30px auto 10px;
+    padding: 22px;
+    border: 1px solid #d6ad48;
+    border-radius: 15px;
+    background: rgba(0, 35, 20, 0.55);
+    text-align: center;
+}
+
+.quran-verse h2,
+.quran-verse h3,
+.verse-reference {
+    color: #f8e4a0;
+}
+
+.arabic-verse {
+    color: #ffe7a3;
+    font-size: 27px;
+    line-height: 2.2;
+    font-family: serif;
+}
+
+.urdu-translation {
+    color: white;
+    font-size: 19px;
+    line-height: 2;
+}
+
+.verse-reference {
+    font-size: 15px;
+    margin-top: 15px;
+}
