@@ -615,3 +615,14 @@ h3 {
         background-repeat: repeat-y !important;
     }
 }
+/* MOBILE - SHOW FULL WEDDING IMAGE */
+@media (max-width: 768px) {
+    .welcome-screen,
+    .invitation-screen,
+    #welcomeScreen,
+    #invitationScreen {
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: repeat-y !important;
+    }
+}
