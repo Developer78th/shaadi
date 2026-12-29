@@ -601,3 +601,22 @@ h3 {
         width: 75px;
     }
 }
+
+/* STOP IMAGE REPEATING - FINAL FIX */
+
+.welcome-screen,
+.invitation-screen,
+#welcomeScreen,
+#invitationScreen {
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 20, 0.20),
+            rgba(0, 35, 20, 0.30)
+        ),
+        url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
+
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: scroll !important;
+}
