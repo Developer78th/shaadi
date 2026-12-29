@@ -606,30 +606,28 @@ body {
 }
 
 /* Mobile background visibility */
+/* WEDDING IMAGE BEHIND INVITATION CARD */
+
+.invitation-card {
+    background:
+        linear-gradient(
+            rgba(0, 35, 20, 0.45),
+            rgba(0, 35, 20, 0.55)
+        ),
+        url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
+
+    background-size: cover !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
 @media (max-width: 768px) {
-    .invitation-screen {
-        position: relative;
-        isolation: isolate;
-        background: transparent !important;
-        min-height: 100vh;
-        height: auto !important;
-    }
-
-    .invitation-screen::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: -1;
-
-        background-image:
-            linear-gradient(
-                rgba(0, 35, 20, 0.25),
-                rgba(0, 35, 20, 0.35)
-            ),
-            url("https://developer78th.github.io/shaadi/images/wedding-bg.png");
-
-        background-size: 100% auto;
-        background-position: center top;
-        background-repeat: repeat-y;
+    .invitation-card {
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: repeat-y !important;
     }
 }
