@@ -33,6 +33,9 @@ img {
 }
 
 /* WEDDING BACKGROUND - LAPTOP */
+
+/* REPEATED WEDDING PHOTO BACKGROUND */
+
 .welcome-screen,
 .invitation-screen,
 #welcomeScreen,
@@ -42,23 +45,25 @@ img {
     min-height: 100vh;
     width: 100%;
 
-    background-color: var(--deep-green) !important;
+    background-color: #032f24 !important;
+
     background-image:
         linear-gradient(
-            rgba(0, 35, 20, 0.15),
-            rgba(0, 35, 20, 0.25)
+            rgba(0, 35, 20, 0.20),
+            rgba(0, 35, 20, 0.20)
         ),
         url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
 
-    background-size: cover !important;
-    background-position: center 15% !important;
-    background-repeat: no-repeat !important;
+    background-size: 100% auto !important;
+    background-position: center top !important;
+    background-repeat: repeat-y !important;
 
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 35px 20px;
 }
+
 
 /* WELCOME AND INVITATION CARDS */
 .welcome-card,
