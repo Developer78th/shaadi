@@ -91,6 +91,30 @@ async function verifyInvitation() {
     }
 }
 
+// Create colourful detail rows
+function createDetailRow(icon, label, value, color) {
+    const row = document.createElement("p");
+
+    row.style.display = "flex";
+    row.style.alignItems = "center";
+    row.style.gap = "10px";
+    row.style.margin = "12px 0";
+    row.style.color = "#ffffff";
+
+    const iconElement = document.createElement("span");
+    iconElement.textContent = icon;
+    iconElement.style.fontSize = "22px";
+    iconElement.style.minWidth = "28px";
+
+    const textElement = document.createElement("span");
+    textElement.textContent = `${label}: ${value}`;
+    textElement.style.color = color || "#ffffff";
+
+    row.append(iconElement, textElement);
+
+    return row;
+}
+
 function showInvitation() {
     if (!invitationData) return;
 
@@ -106,7 +130,6 @@ function showInvitation() {
         if (!details) return;
 
         const personInfo = invitationData.persons[eventName];
-
         if (!personInfo) return;
 
         let personsText = "";
@@ -130,26 +153,47 @@ function showInvitation() {
         const heading = document.createElement("h3");
         heading.textContent = eventName;
 
-        const date = document.createElement("p");
-        date.textContent = `Date: ${details.date}`;
+        heading.style.color = "#e8c45b";
+        heading.style.textAlign = "center";
+        heading.style.fontSize = "24px";
 
-        const time = document.createElement("p");
-        time.textContent = `Time: ${details.time}`;
+        const date = createDetailRow(
+            "📅", "Date", details.date, "#ffffff"
+        );
 
-        const venue = document.createElement("p");
-        venue.textContent = `Venue: ${details.venue}`;
+        const time = createDetailRow(
+            "🕒", "Time", details.time, "#ffffff"
+        );
 
-        const persons = document.createElement("p");
-        persons.textContent = `Invitation: ${personsText}`;
+        const venue = createDetailRow(
+            "📍", "Venue", details.venue, "#ffffff"
+        );
 
-        eventBox.append(heading, date, time, venue, persons);
+        const persons = createDetailRow(
+            "👥", "Invitation", personsText, "#ffffff"
+        );
+
+        eventBox.append(
+            heading,
+            date,
+            time,
+            venue,
+            persons
+        );
 
         if (details.map) {
             const mapLink = document.createElement("a");
+
             mapLink.href = details.map;
             mapLink.target = "_blank";
             mapLink.rel = "noopener noreferrer";
-            mapLink.textContent = "View Location";
+            mapLink.textContent = "🗺️ View Location";
+
+            mapLink.style.display = "inline-block";
+            mapLink.style.marginTop = "10px";
+            mapLink.style.color = "#f8d878";
+            mapLink.style.textDecoration = "none";
+
             eventBox.appendChild(mapLink);
         }
 
@@ -168,14 +212,16 @@ function startCountdown() {
     const countdownElement = document.getElementById("countdown");
     if (!countdownElement) return;
 
-    const targetDate = new Date("2027-01-05T19:00:00").getTime();
+    const targetDate =
+        new Date("2027-01-05T19:00:00+05:00").getTime();
 
     function updateCountdown() {
         const now = Date.now();
         const difference = targetDate - now;
 
         if (difference <= 0) {
-            countdownElement.textContent = "The wedding celebrations have started!";
+            countdownElement.textContent =
+                "The wedding celebrations have started!";
             return;
         }
 
@@ -204,13 +250,13 @@ function setupRSVP() {
         if (!invitationData) return;
 
         const message =
-            `Assalam-o-Alaikum!%0A` +
-            `Guest: ${encodeURIComponent(invitationData.guestName)}%0A` +
-            `RSVP: ${encodeURIComponent(status)}%0A` +
+            `Assalam-o-Alaikum!\n` +
+            `Guest: ${invitationData.guestName}\n` +
+            `RSVP: ${status}\n` +
             `Ali ♥ Rabia Wedding Invitation`;
 
         window.open(
-            `https://wa.me/923252467216?text=${message}`,
+            `https://wa.me/923252467216?text=${encodeURIComponent(message)}`,
             "_blank"
         );
     }
