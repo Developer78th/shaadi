@@ -578,3 +578,47 @@ body {
     font-size: 15px;
     margin-top: 15px;
 }
+
+/* TRANSPARENT ROYAL WEDDING DESIGN */
+
+.welcome-card,
+.invitation-card {
+    background: rgba(0, 35, 20, 0.22) !important;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
+
+/* Welcome content transparent */
+.welcome-content {
+    background: rgba(0, 35, 20, 0.18) !important;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
+
+/* Event cards transparent */
+.event-box {
+    background: rgba(0, 35, 20, 0.25) !important;
+}
+
+/* Quran verse transparent */
+.quran-verse {
+    background: rgba(0, 35, 20, 0.25) !important;
+}
+
+/* Mobile background visibility */
+@media (max-width: 768px) {
+    .welcome-screen,
+    #invitationScreen {
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+    }
+
+    .welcome-card,
+    .invitation-card {
+        background: rgba(0, 35, 20, 0.18) !important;
+        padding: 25px 15px;
+    }
+}
+
