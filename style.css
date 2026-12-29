@@ -561,3 +561,46 @@ h3 {
     }
 }
 ```
+
+/* FINAL WEDDING PHOTO BACKGROUND FIX */
+
+.welcome-screen,
+.invitation-screen,
+#welcomeScreen,
+#invitationScreen {
+    background-color: #032f24 !important;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 20, 0.12),
+            rgba(0, 35, 20, 0.12)
+        ),
+        url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
+
+    background-size: 100% auto !important;
+    background-position: center top !important;
+    background-repeat: repeat-y !important;
+}
+
+/* LAPTOP */
+@media (min-width: 769px) {
+    .welcome-screen,
+    .invitation-screen,
+    #welcomeScreen,
+    #invitationScreen {
+        background-size: 100% auto !important;
+        background-repeat: repeat-y !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .welcome-screen,
+    .invitation-screen,
+    #welcomeScreen,
+    #invitationScreen {
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: repeat-y !important;
+    }
+}
