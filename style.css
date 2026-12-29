@@ -600,3 +600,21 @@ h3 {
         width: 75px;
     }
 }
+/* GROOM & BRIDE FACE POSITION FIX */
+
+.welcome-screen,
+.invitation-screen,
+#welcomeScreen,
+#invitationScreen {
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 20, 0.15),
+            rgba(0, 35, 20, 0.25)
+        ),
+        url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
+
+    background-size: auto 100vh !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-color: #032f24 !important;
+}
