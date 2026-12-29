@@ -604,3 +604,14 @@ h3 {
         background-repeat: repeat-y !important;
     }
 }
+/* MOBILE BACKGROUND FACE VISIBILITY FIX */
+@media (max-width: 768px) {
+    .welcome-screen,
+    .invitation-screen,
+    #welcomeScreen,
+    #invitationScreen {
+        background-size: auto 100vh !important;
+        background-position: center center !important;
+        background-repeat: repeat-y !important;
+    }
+}
