@@ -631,47 +631,17 @@ body {
         background-repeat: repeat-y !important;
     }
 }
-/* FULL GROOM PHOTO BACKGROUND - WEDDING WEBSITE */
-
-.welcome-screen,
-#invitationScreen {
-    position: relative;
-    isolation: isolate;
-    min-height: 100vh;
-    width: 100%;
-    background: #032f24 !important;
-    overflow: hidden;
-}
+/* SHOW ONE FULL GROOM PHOTO */
 
 .welcome-screen::before,
 #invitationScreen::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 35, 20, 0.25),
-            rgba(0, 35, 20, 0.35)
-        ),
-        url("https://developer78th.github.io/shaadi/images/wedding-bg.png");
-
-    background-size: 100% auto, 100% auto;
-    background-position: center top, center top;
-    background-repeat: repeat-y, repeat-y;
+    background-size: cover !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
 }
 
-/* Transparent invitation cards */
-.welcome-card,
-.invitation-card,
-.welcome-content {
-    background: rgba(0, 35, 20, 0.20) !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-}
-
-.event-box,
-.quran-verse {
-    background: rgba(0, 35, 20, 0.25) !important;
+/* Keep photo visible behind the content */
+.welcome-screen,
+#invitationScreen {
+    background: #032f24 !important;
 }
