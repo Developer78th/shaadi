@@ -1,10 +1,7 @@
-
+```css
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
-/* =================================
-   GLOBAL SETTINGS
-================================= */
-
+/* GLOBAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -35,10 +32,7 @@ img {
     max-width: 100%;
 }
 
-/* =================================
-   FULL WEDDING PHOTO BACKGROUND
-================================= */
-
+/* WEDDING BACKGROUND - LAPTOP */
 .welcome-screen,
 .invitation-screen,
 #welcomeScreen,
@@ -48,8 +42,7 @@ img {
     min-height: 100vh;
     width: 100%;
 
-    background-color: #032f24 !important;
-
+    background-color: var(--deep-green) !important;
     background-image:
         linear-gradient(
             rgba(0, 35, 20, 0.15),
@@ -57,8 +50,8 @@ img {
         ),
         url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
 
-    background-size: 100% auto !important;
-    background-position: center top !important;
+    background-size: cover !important;
+    background-position: center 15% !important;
     background-repeat: no-repeat !important;
 
     display: flex;
@@ -66,10 +59,8 @@ img {
     justify-content: center;
     padding: 35px 20px;
 }
-/* =================================
-   WELCOME AND INVITATION CARDS
-================================= */
 
+/* WELCOME AND INVITATION CARDS */
 .welcome-card,
 .invitation-card {
     width: 100%;
@@ -82,7 +73,6 @@ img {
     outline-offset: 8px;
 
     background: rgba(0, 35, 20, 0.22) !important;
-
     box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
 
     backdrop-filter: none;
@@ -97,18 +87,12 @@ img {
     color: white;
 
     background: rgba(0, 35, 20, 0.20) !important;
-
     border: 1px solid rgba(214, 173, 72, 0.55);
     border-radius: 20px;
 }
 
-/* =================================
-   HEADINGS AND TEXT
-================================= */
-
-h1,
-h2,
-h3 {
+/* HEADINGS AND TEXT */
+h1, h2, h3 {
     font-family: 'Cormorant Garamond', serif;
     color: var(--gold);
 }
@@ -158,10 +142,7 @@ h3 {
     background: var(--gold);
 }
 
-/* =================================
-   COUPLE NAMES
-================================= */
-
+/* COUPLE NAMES */
 .couple-names,
 .invitation-couple-names {
     color: var(--light-gold);
@@ -190,10 +171,7 @@ h3 {
     font-size: 20px;
 }
 
-/* =================================
-   BUTTONS
-================================= */
-
+/* BUTTONS */
 .gold-button {
     border: 1px solid var(--gold);
     background: var(--gold);
@@ -233,10 +211,7 @@ h3 {
     transform: scale(1.04);
 }
 
-/* =================================
-   WELCOME EVENTS
-================================= */
-
+/* WELCOME EVENTS */
 .welcome-events {
     display: flex;
     justify-content: center;
@@ -258,10 +233,7 @@ h3 {
     color: white;
 }
 
-/* =================================
-   INVITATION EVENTS
-================================= */
-
+/* INVITATION EVENTS */
 .events-container {
     display: grid;
     gap: 15px;
@@ -299,10 +271,7 @@ h3 {
     margin: 25px 0;
 }
 
-/* =================================
-   QURAN VERSE
-================================= */
-
+/* QURAN VERSE */
 .quran-verse {
     max-width: 850px;
     margin: 30px auto 10px;
@@ -337,10 +306,7 @@ h3 {
     margin-top: 15px;
 }
 
-/* =================================
-   COUNTDOWN
-================================= */
-
+/* COUNTDOWN */
 .countdown-section {
     margin: 30px 0;
 }
@@ -377,10 +343,7 @@ h3 {
     font-size: 11px;
 }
 
-/* =================================
-   RSVP
-================================= */
-
+/* RSVP */
 .rsvp-section {
     margin-top: 35px;
     border-top: 1px solid var(--gold);
@@ -394,10 +357,7 @@ h3 {
     max-width: 300px;
 }
 
-/* =================================
-   INVITATION GENERATOR FORM
-================================= */
-
+/* INVITATION GENERATOR FORM */
 #invitationForm {
     text-align: left;
 }
@@ -458,10 +418,7 @@ h3 {
     color: var(--light-gold);
 }
 
-/* =================================
-   FOOTER
-================================= */
-
+/* FOOTER */
 .welcome-footer {
     color: var(--light-gold);
     font-size: 10px;
@@ -469,22 +426,15 @@ h3 {
     margin-top: 35px;
 }
 
-/* =================================
-   HIDDEN ELEMENTS
-================================= */
-
+/* HIDDEN ELEMENTS */
 .hidden,
 #welcomeScreen.hidden,
 #invitationScreen.hidden {
     display: none !important;
 }
 
-/* =================================
-   TABLET RESPONSIVE
-================================= */
-
+/* TABLET */
 @media (max-width: 768px) {
-
     .welcome-card,
     .invitation-card {
         width: 94%;
@@ -529,14 +479,20 @@ h3 {
     p {
         line-height: 1.6;
     }
+
+    /* MOBILE BACKGROUND */
+    .welcome-screen,
+    .invitation-screen,
+    #welcomeScreen,
+    #invitationScreen {
+        background-size: auto 100vh !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+    }
 }
 
-/* =================================
-   MOBILE RESPONSIVE
-================================= */
-
+/* MOBILE SMALL SCREENS */
 @media (max-width: 600px) {
-
     .welcome-card,
     .invitation-card {
         padding: 30px 15px;
@@ -586,7 +542,6 @@ h3 {
 }
 
 @media (max-width: 400px) {
-
     h1 {
         font-size: 25px;
     }
@@ -600,21 +555,4 @@ h3 {
         width: 75px;
     }
 }
-/* GROOM & BRIDE FACE POSITION FIX */
-
-.welcome-screen,
-.invitation-screen,
-#welcomeScreen,
-#invitationScreen {
-    background-image:
-        linear-gradient(
-            rgba(0, 35, 20, 0.15),
-            rgba(0, 35, 20, 0.25)
-        ),
-        url("https://developer78th.github.io/shaadi/images/wedding-bg.png") !important;
-
-    background-size: auto 100vh !important;
-    background-position: center top !important;
-    background-repeat: no-repeat !important;
-    background-color: #032f24 !important;
-}
+```
