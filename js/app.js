@@ -6,20 +6,20 @@ const eventDetails = {
     Mehndi: {
         date: "05-01-2027",
         time: "7:00 PM",
-        venue: "At house",
-        map: ""
+        venue: "At Home",
+        map: "https://maps.app.goo.gl/iBGccxEwZgBKKgRE8?g_st=aw"
     },
     Baraat: {
         date: "06-01-2027",
         time: "8:00 PM",
-        venue: "Diamond Marquee",
-        map: ""
+        venue: "Diamond Marquee,Gujrat Road, Jalal Pur Jattan",
+        map: "https://maps.app.goo.gl/uXpEhUerTM5ok3vHA?g_st=aw"
     },
     Walima: {
         date: "07-01-2027",
         time: "7:00 PM",
-        venue: "Guddu Marquee",
-        map: ""
+        venue: "Waqar Marriage Hall ,Jalal Pur Jattan, shahbazpur road",
+        map: "https://maps.app.goo.gl/h84wvp17vpmSkr9P6?g_st=aw"
     }
 };
 
