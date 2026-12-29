@@ -620,3 +620,15 @@ h3 {
     background-repeat: no-repeat !important;
     background-attachment: scroll !important;
 }
+
+/* PRESERVE ORIGINAL PHOTO PROPORTIONS */
+
+.welcome-screen,
+.invitation-screen,
+#welcomeScreen,
+#invitationScreen {
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-color: #032f24 !important;
+}
